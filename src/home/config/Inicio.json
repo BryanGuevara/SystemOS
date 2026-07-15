@@ -1,0 +1,29 @@
+{
+    "Inicio": [
+        {
+            "Nombre": "BagOS",
+            "Ruta": "",
+            "Icono": ""
+        },
+        {
+            "Nombre": "Block de Notas",
+            "Ruta": "",
+            "Icono": ""
+        },
+        {
+            "Nombre": "Navegador",
+            "Ruta": "",
+            "Icono": ""
+        },
+        {
+            "Nombre": "Ajustes",
+            "Ruta": "",
+            "Icono": ""
+        },
+        {
+            "Nombre": "Apagar",
+            "Ruta": "",
+            "Icono": ""
+        }
+    ]
+}

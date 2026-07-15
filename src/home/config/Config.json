@@ -1,0 +1,30 @@
+{
+    "Usuario": {
+        "Nombre": "Bryan",
+        "Password": "123"
+    },
+    
+    "Sistema": {
+        "Wallpaper": "/home/user/images/Wallpaper.png",
+        "Tema": "Claro",
+        "Idioma": "es"
+    },
+
+    "MenuInicio": [
+        {
+            "Nombre": "Bloc de Notas",
+            "Ruta": "apps/notepad.jar",
+            "Icono": "icons/notepad.png"
+        },
+        {
+            "Nombre": "Navegador",
+            "Ruta": "apps/browser.jar",
+            "Icono": "icons/browser.png"
+        },
+        {
+            "Nombre": "Ajustes",
+            "Ruta": "apps/settings.jar",
+            "Icono": "icons/settings.png"
+        }
+    ]
+}
